@@ -1,0 +1,170 @@
+[
+  {
+    "id": "air-spain",
+    "name": "Air Spain Carbon",
+    "brand": "Opura Athletics",
+    "description": "The ultimate cyberpunk athletic sneaker, engineered with a carbon-fiber plate and self-adjusting fit system. Built for speed, responsiveness, and unparalleled street aesthetics.",
+    "price": 4500,
+    "rating": 4.9,
+    "reviewsCount": 142,
+    "image": "/images/sneaker1.png",
+    "category": "Smart Sneaker",
+    "sizes": [7, 8, 9, 10, 11],
+    "colors": ["#1E1E1E", "#FF3B30", "#007AFF"],
+    "inStock": true,
+    "features": [
+      "Autofit automatic lacing system",
+      "Full-length carbon fiber propulsive plate",
+      "High-density responsive foam cushioning",
+      "Cyber-glow neon side accents"
+    ],
+    "specs": {
+      "weight": "280g",
+      "material": "Recycled AeroMesh & Carbon Shell",
+      "batteryLife": "72 Hours (Wireless Charging)",
+      "connectivity": "Bluetooth 5.3",
+      "cushioning": "Max (Reactive Foam)",
+      "durability": "High (Reinforced Toe)"
+    }
+  },
+  {
+    "id": "quantum-racer",
+    "name": "Quantum Racer X",
+    "brand": "NeoKinetics",
+    "description": "Featuring quantum-foam cushioning and electromagnetic heel dampeners. Syncs with your mobile device to track steps, stride velocity, and ground impact force in real-time.",
+    "price": 3800,
+    "rating": 4.8,
+    "reviewsCount": 98,
+    "image": "/images/sneaker2.png",
+    "category": "Performance Running",
+    "sizes": [8, 9, 10, 11, 12],
+    "colors": ["#FFFFFF", "#00FF66", "#FFCC00"],
+    "inStock": true,
+    "features": [
+      "Real-time gait and impact analytics",
+      "Electromagnetic adaptive heel shock absorption",
+      "Waterproof nanocoating (IPX7)",
+      "Vapor-weave breathable upper mesh"
+    ],
+    "specs": {
+      "weight": "295g",
+      "material": "VaporWeave & TPU Overlays",
+      "batteryLife": "96 Hours",
+      "connectivity": "Bluetooth 5.2 & ANT+",
+      "cushioning": "Adaptive (Electro-Magnet)",
+      "durability": "Excellent (Weatherproof)"
+    }
+  },
+  {
+    "id": "bot-runner",
+    "name": "Bot Runner Pro",
+    "brand": "Opura Athletics",
+    "description": "Directly inspired by the BotLeague arena, these lightweight sneakers feature a tire-tread outsole for maximum grip and an aerospace-grade wire casing for lockdown support.",
+    "price": 2900,
+    "rating": 4.7,
+    "reviewsCount": 86,
+    "image": "/images/sneaker3.png",
+    "category": "Street Cyber",
+    "sizes": [7, 8, 9, 10, 11],
+    "colors": ["#111111", "#FF9500", "#5856D6"],
+    "inStock": true,
+    "features": [
+      "Tire-tread high-traction rubber outsole",
+      "Aerospace wire locking system",
+      "Thermal regulating interior lining",
+      "Ultra-responsive micro-rebound sole"
+    ],
+    "specs": {
+      "weight": "310g",
+      "material": "Synthetic Kevlar & Rubber",
+      "batteryLife": "N/A (Non-Electric)",
+      "connectivity": "N/A",
+      "cushioning": "Medium-High (Micro-Rebound)",
+      "durability": "Extreme (Kevlar Weave)"
+    }
+  },
+  {
+    "id": "nebula-glide",
+    "name": "Nebula Glide Fit",
+    "brand": "Aether Footwear",
+    "description": "A lightweight lifestyle sneaker crafted with zero-gravity cushion technology. Ideal for casual wear, flight travel, and light urban running with a sock-like fit.",
+    "price": 2100,
+    "rating": 4.6,
+    "reviewsCount": 115,
+    "image": "/images/sneaker4.png",
+    "category": "Lifestyle Glassmorphism",
+    "sizes": [6, 7, 8, 9, 10, 11],
+    "colors": ["#E5E5EA", "#AF52DE", "#34C759"],
+    "inStock": false,
+    "features": [
+      "Zero-gravity nitrogen-infused midsole",
+      "One-piece knit sock-like collar",
+      "Translucent TPU midfoot stabilization",
+      "Slip-on speed entry design"
+    ],
+    "specs": {
+      "weight": "240g",
+      "material": "PrimeKnit & Translucent TPU",
+      "batteryLife": "N/A",
+      "connectivity": "N/A",
+      "cushioning": "Soft (Nitrogen-Foam)",
+      "durability": "Medium (Knit structure)"
+    }
+  },
+  {
+    "id": "titan-trekker",
+    "name": "Titanium Trekker",
+    "brand": "NeoKinetics",
+    "description": "The heavy-duty outdoor tactical shoe built for rugged environments. Outfitted with metal eyelets, deep lugged Vibram soles, and steel-toe protection for maximum resilience.",
+    "price": 4200,
+    "rating": 4.9,
+    "reviewsCount": 64,
+    "image": "/images/sneaker5.png",
+    "category": "Outdoor Adventure",
+    "sizes": [8, 9, 10, 11, 12, 13],
+    "colors": ["#3A3A3C", "#8E8E93"],
+    "inStock": true,
+    "features": [
+      "Heavy duty steel-toe cap protection",
+      "Deep lugged Vibram high-durability outsole",
+      "Waterproof gusseted tongue and seam sealing",
+      "Reflective paracord tactical laces"
+    ],
+    "specs": {
+      "weight": "420g",
+      "material": "Ballistic Nylon & Vibram Rubber",
+      "batteryLife": "N/A",
+      "connectivity": "N/A",
+      "cushioning": "Firm (Stabilizing Plate)",
+      "durability": "Extreme (Industrial Grade)"
+    }
+  },
+  {
+    "id": "cyber-sprint",
+    "name": "Cyber Sprint Prime",
+    "brand": "Opura Athletics",
+    "description": "Ultra-lightweight sprint shoe designed for explosive acceleration. Imbued with a dual-stage recoil carbon frame and digital stride telemetry to optimize track performance.",
+    "price": 4900,
+    "rating": 5.0,
+    "reviewsCount": 43,
+    "image": "/images/sneaker6.png",
+    "category": "Performance Running",
+    "sizes": [7, 8, 9, 10, 11],
+    "colors": ["#FF2D55", "#000000"],
+    "inStock": true,
+    "features": [
+      "Dual-stage recoil carbon frame technology",
+      "Featherlight mesh shell weighs under 200g",
+      "Digital stride metrics via built-in gyroscope",
+      "Aero-optimized sleek aerodynamic profile"
+    ],
+    "specs": {
+      "weight": "190g",
+      "material": "Monofilament Mesh & Carbon Fiber",
+      "batteryLife": "48 Hours (Fast Charging)",
+      "connectivity": "Bluetooth 5.3 & ANT+",
+      "cushioning": "Firm & Propulsive",
+      "durability": "Medium-High (Track Specific)"
+    }
+  }
+]
